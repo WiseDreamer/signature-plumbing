@@ -5,7 +5,7 @@ import { routerWithQueryClient } from "@tanstack/react-router-with-query";
 import { ConvexQueryClient } from "@convex-dev/react-query";
 import { ConvexProvider } from "convex/react";
 import "react";
-const appCss = "https://github.com/WiseDreamer/signature-plumbing/assets/app-CJQcW9mP.css";
+const appCss = "/assets/app-CJQcW9mP.css";
 const Route$1 = createRootRouteWithContext()({
   head: () => ({
     meta: [
