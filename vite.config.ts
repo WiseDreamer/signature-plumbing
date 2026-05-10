@@ -5,10 +5,13 @@ import tailwindcss from '@tailwindcss/vite'
 import viteReact from '@vitejs/plugin-react'
 
 export default defineConfig({
+  base: 'https://github.com/WiseDreamer/signature-plumbing',
+
   server: {
     port: 3000,
     allowedHosts: true,
   },
+
   plugins: [
     tailwindcss(),
     tsConfigPaths({
